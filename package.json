@@ -1,0 +1,24 @@
+{
+	"name": "calculadora-vue",
+	"private": true,
+	"version": "0.0.0",
+	"type": "module",
+	"scripts": {
+		"dev": "vite",
+		"build": "vite build",
+		"preview": "vite preview"
+	},
+	"dependencies": {
+		"vue": "^3.5.18",
+		"vuex": "^4.1.0"
+	},
+	"devDependencies": {
+		"@tailwindcss/vite": "^4.1.11",
+		"@vitejs/plugin-vue": "^6.0.1",
+		"autoprefixer": "^10.4.21",
+		"daisyui": "^5.0.50",
+		"postcss": "^8.5.6",
+		"tailwindcss": "^4.1.11",
+		"vite": "^7.1.0"
+	}
+}
